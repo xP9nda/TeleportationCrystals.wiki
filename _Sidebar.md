@@ -1,5 +1,6 @@
 ## TeleportationCrystals
 - [**Home**](https://github.com/xP9nda/TeleportationCrystals/wiki)
+- [**Changelog**](https://github.com/xP9nda/TeleportationCrystals/wiki/Changelog)
 
 ---
 
